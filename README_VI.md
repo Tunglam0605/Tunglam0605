@@ -1,290 +1,157 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Tung Lam Automation — Robotics Engineer" />
+<img src="https://github.com/Tunglam0605.png" width="140" alt="Nguyễn Khắc Tùng Lâm" />
 
-<br/>
+# Nguyễn Khắc Tùng Lâm
 
-[**English**](./README.md) &nbsp;·&nbsp; [**Tiếng Việt**](./README_VI.md)
+### Robotics · Embedded Realtime · ROS 2 · Machine Vision
 
-</div>
+Kỹ sư Robot / Điều khiển & Tự động hoá, xây dựng hệ thống thực tế từ **điều khiển MCU realtime đến perception, truyền thông, diagnostics và tích hợp robot hoàn chỉnh**.
 
-<br/>
+<p>
+  <a href="https://github.com/Tunglam0605"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:tunglam652004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
----
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Tunglam0605&style=flat-square&color=0ea5e9" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Based_in-Vietnam-da251d?style=flat-square" alt="Based in Vietnam" />
+  <img src="https://img.shields.io/badge/Role-Robotics_Engineer-2563EB?style=flat-square" alt="Robotics Engineer" />
+</p>
 
-<div align="center">
-
-## 01 · HỒ SƠ KỸ SƯ
-
-**Nguyễn Khắc Tùng Lâm — Kỹ sư Robot / Điều khiển & Tự động hoá**
-
-Tập trung xây dựng các hệ robot thực tế với ưu tiên **realtime, tích hợp hệ thống, khả năng quan sát lỗi và khả năng bảo trì dài hạn**.
-
-`Kiến trúc trước` · `Realtime` · `Robustness` · `Diagnostics` · `System Integration`
-
-</div>
-
----
-
-<div align="center">
-
-## 02 · KIẾN TRÚC HỆ THỐNG
-
-Từ perception và điều phối cấp cao xuống tầng điều khiển MCU có tính xác định.
-
-<br/>
-
-<img src="./assets/system-stack.svg" width="100%" alt="Kiến trúc hệ thống robot" />
+[**English**](./README.md) · [**Tiếng Việt**](./README_VI.md)
 
 </div>
 
 ---
 
-<div align="center">
+## Tổng quan GitHub
 
-## 03 · NĂNG LỰC KỸ THUẬT CỐT LÕI
-
-Một stack cân bằng giữa embedded control, robotics software, motion và perception.
-
-</div>
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-
-### EMBEDDED & REALTIME
-
-**Firmware có tính xác định và giao tiếp phần cứng**
-
-`STM32 F1/F4/H7` · `ESP32/S3`<br/>
-`C/C++` · `FreeRTOS`<br/>
-`DMA` · `UART` · `USB CDC` · `CAN`<br/>
-`ADC` · `Timer` · `Encoder`<br/>
-`Watchdog` · `Bootloader` · `OTA`
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### MOTION & CONTROL
-
-**Điều khiển vòng kín cho robot di động và cơ cấu**
-
-`PID / PIDAW` · `Fuzzy Control`<br/>
-`Velocity / Position Control`<br/>
-`Motion Profile` · `Odometry`<br/>
-`Mecanum IK/FK` · `Omni/Swerve`<br/>
-`Encoder + IMU` · `Robot Arm`
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-
-### ROS 2 & INTEGRATION
-
-**Phần mềm robot phân tán và supervisory control**
-
-`ROS 2` · `TF2` · `Nav2`<br/>
-`Mission Supervisor` · `FSM`<br/>
-`Command Arbitration`<br/>
-`MCU Bridge` · `Diagnostics`<br/>
-`PySide6 Engineering Tools`
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### VISION & SENSING
-
-**Perception gắn trực tiếp với hành vi robot**
-
-`OpenCV` · `YOLO` · `AprilTag`<br/>
-`Intel RealSense` · `ROI`<br/>
-`Pixel → World Mapping`<br/>
-`Multi-camera Monitoring`<br/>
-`SICK / ToF Sensors`
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=default&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
+    <img align="center" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=github_dark&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=default&hide_border=true" />
+    <img align="center" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=github_dark&hide_border=true" />
+  </picture>
+</p>
 
 ---
 
-<div align="center">
+## Về tôi
 
-## 04 · DỰ ÁN KỸ THUẬT TIÊU BIỂU
+Mình thích xây dựng **một hệ robot hoàn chỉnh thay vì chỉ các module rời rạc**:
 
-Các repo public đại diện cho những tầng khác nhau trong robotics stack.
+> **Cảm biến & Perception → ROS 2 / SBC → Mission & Supervisory Control → Truyền thông → STM32 Realtime Control → Motor & Cơ cấu**
 
-</div>
+Trọng tâm của mình là làm cho toàn bộ hệ thống **có tính xác định, quan sát được lỗi, fail-safe và dễ bảo trì**, chứ không chỉ làm từng phần chạy được.
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
+Mình dùng GitHub vừa là workspace dự án, vừa là engineering notebook để lưu firmware, robot software, thử nghiệm, diagnostics, integration work và các công cụ tái sử dụng.
 
-### [TungLamvsRoBo_2025](https://github.com/Tunglam0605/TungLamvsRoBo_2025)
-**Nền tảng robot thi đấu**
+### Trọng tâm kỹ thuật
 
-Motion control · cơ cấu · tích hợp hệ thống
+- **Embedded realtime:** STM32 F1/F4/H7, ESP32/S3, FreeRTOS, DMA, timer, encoder, watchdog, bootloader và OTA.
+- **Motion & control:** PID/PIDAW, fuzzy control, motion profile, mecanum IK/FK, odometry, encoder + IMU feedback, swerve và cơ cấu robot.
+- **ROS 2 & integration:** TF2, Nav2, mission supervisor, FSM, command arbitration, MCU bridge, diagnostics và PySide6 engineering tools.
+- **Machine vision:** OpenCV, YOLO, AprilTag, Intel RealSense, ROI processing, pixel-to-world mapping và multi-camera monitoring.
+- **Industrial connectivity:** UART, USB CDC, CAN, Ethernet, Wi-Fi, MQTT, WebUI, cảm biến công nghiệp và remote diagnostics.
 
-</td>
-<td width="50%" align="center" valign="top">
+---
 
-### [TungLamvsSwerveDriver](https://github.com/Tunglam0605/TungLamvsSwerveDriver)
-**Hệ điều khiển Swerve Drive**
+## Một số dự án public tiêu biểu
 
-Kinematics · embedded control · drivetrain integration
+### Robotics và điều khiển
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
+<p align="center">
+  <a href="https://github.com/Tunglam0605/TungLamvsRoBo_2025"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsRoBo_2025&theme=transparent&description_lines_count=3" alt="TungLamvsRoBo_2025 repository" /></a>
+  <a href="https://github.com/Tunglam0605/TungLamvsSwerveDriver"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSwerveDriver&theme=transparent&description_lines_count=3" alt="TungLamvsSwerveDriver repository" /></a>
+</p>
 
-### [TungLamvsOmniSwerve](https://github.com/Tunglam0605/TungLamvsOmniSwerve)
-**Kiến trúc robot di động**
+<p align="center">
+  <a href="https://github.com/Tunglam0605/TungLamvsOmniSwerve"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsOmniSwerve&theme=transparent&description_lines_count=3" alt="TungLamvsOmniSwerve repository" /></a>
+  <a href="https://github.com/Tunglam0605/Ros2---Robot"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=Ros2---Robot&theme=transparent&description_lines_count=3" alt="Ros2 Robot repository" /></a>
+</p>
 
-Omni / swerve · motion experiments · control
+### Embedded và tích hợp công nghiệp
 
-</td>
-<td width="50%" align="center" valign="top">
+<p align="center">
+  <a href="https://github.com/Tunglam0605/TungLamvsSTM32H745I-Discovery"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSTM32H745I-Discovery&theme=transparent&description_lines_count=3" alt="STM32H745I Discovery repository" /></a>
+  <a href="https://github.com/Tunglam0605/TungLamvsSickDT50"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSickDT50&theme=transparent&description_lines_count=3" alt="SICK DT50 repository" /></a>
+</p>
 
-### [Ros2---Robot](https://github.com/Tunglam0605/Ros2---Robot)
-**Workspace robot ROS 2**
+<p align="center">
+  <a href="https://github.com/Tunglam0605/TungLamvsPosition-STM32F1-USB"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsPosition-STM32F1-USB&theme=transparent&description_lines_count=3" alt="STM32F1 USB position control repository" /></a>
+  <a href="https://github.com/Tunglam0605/TungLamvsRobotHand"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsRobotHand&theme=transparent&description_lines_count=3" alt="Robot Hand repository" /></a>
+</p>
 
-Navigation · integration · high-level control
+> Một số hệ thống hướng production được duy trì trong repo private, gồm **AprilTag warehouse monitoring, ESP32 industrial gateway, Callbox OTA/WebUI, STM32 bootloader và các nền tảng robot tích hợp**.
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
+---
 
-### [TungLamvsSTM32H745I-Discovery](https://github.com/Tunglam0605/TungLamvsSTM32H745I-Discovery)
-**Embedded hiệu năng cao**
-
-STM32H7 · realtime firmware · hardware bring-up
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### [TungLamvsSickDT50](https://github.com/Tunglam0605/TungLamvsSickDT50)
-**Tích hợp cảm biến công nghiệp**
-
-SICK DT50 · signal handling · automation interface
-
-</td>
-</tr>
-</table>
+## Bộ công cụ kỹ thuật
 
 <div align="center">
 
-**Các hệ thống production-oriented ở repo private**  
-AprilTag warehouse monitoring · ESP32 industrial gateways · Callbox OTA/WebUI · STM32 bootloaders · robot integration platforms
+<picture>
+  <source media="(max-width: 480px)" srcset="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv&perline=3" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv&perline=9" alt="Technical skills" />
+</picture>
+
+<br/><br/>
+
+<p>
+  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/FreeRTOS-2F6F3E?style=flat-square" alt="FreeRTOS" />
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+  <img src="https://img.shields.io/badge/Robotics-F59E0B?style=flat-square" alt="Robotics" />
+  <img src="https://img.shields.io/badge/Automation-16A34A?style=flat-square" alt="Automation" />
+</p>
 
 </div>
 
 ---
 
-<div align="center">
+## Nguyên tắc kỹ thuật
 
-## 05 · CÁCH TIẾP CẬN KỸ THUẬT
+- **Hiểu toàn bộ hệ thống:** interface, timing, constraints, điều kiện vận hành và failure mode phải được làm rõ trước.
+- **Thiết kế để quan sát được lỗi:** log, telemetry, health state và test tái lập phải giúp giải thích được vấn đề.
+- **Ưu tiên fail-safe:** timeout, validation, watchdog, recovery path và default an toàn là một phần của thiết kế.
+- **Đo trước khi tối ưu:** quyết định về hiệu năng và điều khiển phải dựa trên dữ liệu, không dựa vào cảm giác.
+- **Giữ kiến trúc dễ bảo trì:** module cần ownership rõ, interface ổn định và đủ tài liệu để làm việc lâu dài.
 
-Cùng một bộ nguyên tắc được áp dụng từ firmware MCU tới toàn bộ hệ thống robot.
+---
 
-</div>
+## Kinh nghiệm Robotics
 
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-### DETERMINISTIC
-Realtime phải dự đoán được và có giới hạn rõ ràng.
-
-</td>
-<td width="34%" align="center" valign="top">
-
-### OBSERVABLE
-Log, telemetry và health state phải giải thích được lỗi.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### FAIL-SAFE
-Mất kết nối và trạng thái sai phải có hành vi xác định.
-
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-
-### MODULAR
-Module có trách nhiệm rõ và interface ổn định.
-
-</td>
-<td width="34%" align="center" valign="top">
-
-### MEASURED
-Quyết định kỹ thuật dựa trên đo đạc và kiểm thử.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### MAINTAINABLE
-Sau nhiều tháng hệ thống vẫn phải dễ hiểu và bảo trì.
-
-</td>
-</tr>
-</table>
+- 🤖 **Robocon Vietnam** — kinh nghiệm thi đấu cấp quốc gia giai đoạn 2024–2026.
+- 🏆 **Robot Truy Tìm Kho Báu 2025** — Giải Nhất.
+- 🥈 **UNETI Robotic 2025** — Giải Nhì.
+- 🥇 **RoboBall Challenge 2024** — Giải Nhất.
+- 🥈 **Robot Gắp Vật 2024** — Giải Nhì.
+- 🎯 **Robot Pickleball 2024** — Giải Thiết kế ấn tượng.
+- 👨‍🏫 Hỗ trợ kỹ thuật và mentoring đội nhóm robotics.
 
 ---
 
 <div align="center">
 
-## 06 · KINH NGHIỆM & LIÊN HỆ
+## Liên hệ
 
-</div>
+<p>
+  <a href="mailto:tunglam652004@gmail.com"><strong>Email</strong></a>
+  ·
+  <a href="https://github.com/Tunglam0605"><strong>GitHub</strong></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
+**Xây cả hệ robot. Kiểm chứng từng tầng. Liên tục cải tiến.**
 
-### KINH NGHIỆM ROBOTICS
-
-**Robocon Vietnam**  
-Kinh nghiệm cấp quốc gia · 2024–2026
-
-**Robot Truy Tìm Kho Báu 2025**  
-🥇 Giải Nhất
-
-**UNETI Robotic 2025**  
-🥈 Giải Nhì
-
-**RoboBall Challenge 2024**  
-🥇 Giải Nhất
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### LIÊN HỆ
-
-**Nguyễn Khắc Tùng Lâm**  
-Kỹ sư Robot / Điều khiển & Tự động hoá
-
-📧 **tunglam652004@gmail.com**
-
-💻 [**github.com/Tunglam0605**](https://github.com/Tunglam0605)
-
-<br/>
-
-**Tùng Lâm Automation**  
-`Build · Measure · Debug · Improve`
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-**Robotics · Embedded Realtime · ROS 2 · Machine Vision · System Integration**
+<sub>Realtime Control · ROS 2 · Machine Vision · System Integration</sub>
 
 </div>
