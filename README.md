@@ -14,9 +14,9 @@ Robotics / Control & Automation Engineer building practical systems from **MCU r
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Tunglam0605&style=flat-square&color=0ea5e9" alt="Profile views" />
   <img src="https://img.shields.io/badge/Based_in-Vietnam-da251d?style=flat-square" alt="Based in Vietnam" />
   <img src="https://img.shields.io/badge/Role-Robotics_Engineer-2563EB?style=flat-square" alt="Robotics Engineer" />
+  <img src="https://img.shields.io/badge/Focus-System_Integration-0F766E?style=flat-square" alt="System Integration" />
 </p>
 
 [**English**](./README.md) · [**Tiếng Việt**](./README_VI.md)
@@ -25,20 +25,15 @@ Robotics / Control & Automation Engineer building practical systems from **MCU r
 
 ---
 
-## GitHub overview
+## Engineering snapshot
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=default&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
-    <img align="center" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=github_dark&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=default&hide_border=true" />
-    <img align="center" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=github_dark&hide_border=true" />
-  </picture>
-</p>
+| Area | Focus |
+|---|---|
+| **Embedded realtime** | STM32 F1/F4/H7, ESP32/S3, FreeRTOS, DMA, watchdog, bootloader, OTA |
+| **Motion & control** | PID/PIDAW, fuzzy control, motion profile, mecanum IK/FK, odometry, encoder + IMU |
+| **ROS 2 & integration** | TF2, Nav2, mission supervisor, FSM, command arbitration, MCU bridge, diagnostics |
+| **Machine vision** | OpenCV, YOLO, AprilTag, RealSense, ROI, pixel-to-world, multi-camera monitoring |
+| **Industrial connectivity** | UART, USB CDC, CAN, Ethernet, Wi-Fi, MQTT, WebUI, industrial sensors |
 
 ---
 
@@ -52,43 +47,29 @@ My work is centered on making the whole system **deterministic, observable, fail
 
 I use GitHub as both a project workspace and an engineering notebook for firmware, robot software, experiments, diagnostics, integration work, and reusable tooling.
 
-### Engineering focus
-
-- **Embedded realtime:** STM32 F1/F4/H7, ESP32/S3, FreeRTOS, DMA, timers, encoders, watchdogs, bootloader and OTA.
-- **Motion and control:** PID/PIDAW, fuzzy control, motion profiles, mecanum IK/FK, odometry, encoder + IMU feedback, swerve and robot mechanisms.
-- **ROS 2 and integration:** TF2, Nav2, mission supervisors, FSMs, command arbitration, MCU bridges, diagnostics and PySide6 engineering tools.
-- **Machine vision:** OpenCV, YOLO, AprilTag, Intel RealSense, ROI processing, pixel-to-world mapping and multi-camera monitoring.
-- **Industrial connectivity:** UART, USB CDC, CAN, Ethernet, Wi-Fi, MQTT, WebUI, industrial sensors and remote diagnostics.
-
 ---
 
 ## Selected public engineering projects
 
-### Robotics and control
+### Robotics & control
 
-<p align="center">
-  <a href="https://github.com/Tunglam0605/TungLamvsRoBo_2025"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsRoBo_2025&theme=transparent&description_lines_count=3" alt="TungLamvsRoBo_2025 repository" /></a>
-  <a href="https://github.com/Tunglam0605/TungLamvsSwerveDriver"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSwerveDriver&theme=transparent&description_lines_count=3" alt="TungLamvsSwerveDriver repository" /></a>
-</p>
+| Project | Engineering focus |
+|---|---|
+| [**TungLamvsRoBo_2025**](https://github.com/Tunglam0605/TungLamvsRoBo_2025) | Competition robot platform · motion control · mechanisms · system integration |
+| [**TungLamvsSwerveDriver**](https://github.com/Tunglam0605/TungLamvsSwerveDriver) | Swerve-drive control · kinematics · drivetrain integration |
+| [**TungLamvsOmniSwerve**](https://github.com/Tunglam0605/TungLamvsOmniSwerve) | Omni / swerve mobile robot architecture and motion experiments |
+| [**Ros2---Robot**](https://github.com/Tunglam0605/Ros2---Robot) | ROS 2 navigation · integration · high-level robot control |
 
-<p align="center">
-  <a href="https://github.com/Tunglam0605/TungLamvsOmniSwerve"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsOmniSwerve&theme=transparent&description_lines_count=3" alt="TungLamvsOmniSwerve repository" /></a>
-  <a href="https://github.com/Tunglam0605/Ros2---Robot"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=Ros2---Robot&theme=transparent&description_lines_count=3" alt="Ros2 Robot repository" /></a>
-</p>
+### Embedded & industrial integration
 
-### Embedded and industrial integration
+| Project | Engineering focus |
+|---|---|
+| [**TungLamvsSTM32H745I-Discovery**](https://github.com/Tunglam0605/TungLamvsSTM32H745I-Discovery) | STM32H7 · high-performance embedded development · hardware bring-up |
+| [**TungLamvsSickDT50**](https://github.com/Tunglam0605/TungLamvsSickDT50) | SICK DT50 industrial sensor integration and signal handling |
+| [**TungLamvsPosition-STM32F1-USB**](https://github.com/Tunglam0605/TungLamvsPosition-STM32F1-USB) | STM32F1 position control with USB communication |
+| [**TungLamvsRobotHand**](https://github.com/Tunglam0605/TungLamvsRobotHand) | Robot arm / actuator control and mechanism integration |
 
-<p align="center">
-  <a href="https://github.com/Tunglam0605/TungLamvsSTM32H745I-Discovery"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSTM32H745I-Discovery&theme=transparent&description_lines_count=3" alt="STM32H745I Discovery repository" /></a>
-  <a href="https://github.com/Tunglam0605/TungLamvsSickDT50"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSickDT50&theme=transparent&description_lines_count=3" alt="SICK DT50 repository" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Tunglam0605/TungLamvsPosition-STM32F1-USB"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsPosition-STM32F1-USB&theme=transparent&description_lines_count=3" alt="STM32F1 USB position control repository" /></a>
-  <a href="https://github.com/Tunglam0605/TungLamvsRobotHand"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsRobotHand&theme=transparent&description_lines_count=3" alt="Robot Hand repository" /></a>
-</p>
-
-> Some production-oriented systems are maintained in private repositories, including **AprilTag warehouse monitoring, ESP32 industrial gateways, Callbox OTA/WebUI, STM32 bootloaders, and integrated robot platforms**.
+> Some production-oriented systems are maintained in private repositories, including **AprilTag warehouse monitoring**, **ESP32 industrial gateways**, **Callbox OTA/WebUI**, **STM32 bootloaders**, and **integrated robot platforms**.
 
 ---
 
@@ -96,23 +77,18 @@ I use GitHub as both a project workspace and an engineering notebook for firmwar
 
 <div align="center">
 
-<picture>
-  <source media="(max-width: 480px)" srcset="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv&perline=3" />
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv&perline=9" alt="Technical skills" />
-</picture>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv&perline=9" alt="Technical skills" />
 
 <br/><br/>
 
-<p>
-  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/FreeRTOS-2F6F3E?style=flat-square" alt="FreeRTOS" />
-  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
-  <img src="https://img.shields.io/badge/Robotics-F59E0B?style=flat-square" alt="Robotics" />
-  <img src="https://img.shields.io/badge/Automation-16A34A?style=flat-square" alt="Automation" />
-</p>
+<img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+<img src="https://img.shields.io/badge/FreeRTOS-2F6F3E?style=flat-square" alt="FreeRTOS" />
+<img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+<img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+<img src="https://img.shields.io/badge/Robotics-F59E0B?style=flat-square" alt="Robotics" />
+<img src="https://img.shields.io/badge/Automation-16A34A?style=flat-square" alt="Automation" />
 
 </div>
 
@@ -144,11 +120,11 @@ I use GitHub as both a project workspace and an engineering notebook for firmwar
 
 ## Contact
 
-<p>
-  <a href="mailto:tunglam652004@gmail.com"><strong>Email</strong></a>
-  ·
-  <a href="https://github.com/Tunglam0605"><strong>GitHub</strong></a>
-</p>
+<a href="mailto:tunglam652004@gmail.com"><strong>Email</strong></a>
+·
+<a href="https://github.com/Tunglam0605"><strong>GitHub</strong></a>
+
+<br/><br/>
 
 **Build the whole robot. Verify every layer. Keep improving.**
 
