@@ -14,9 +14,9 @@ Kỹ sư Robot / Điều khiển & Tự động hoá, xây dựng hệ thống t
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Tunglam0605&style=flat-square&color=0ea5e9" alt="Profile views" />
   <img src="https://img.shields.io/badge/Based_in-Vietnam-da251d?style=flat-square" alt="Based in Vietnam" />
   <img src="https://img.shields.io/badge/Role-Robotics_Engineer-2563EB?style=flat-square" alt="Robotics Engineer" />
+  <img src="https://img.shields.io/badge/Focus-System_Integration-0F766E?style=flat-square" alt="System Integration" />
 </p>
 
 [**English**](./README.md) · [**Tiếng Việt**](./README_VI.md)
@@ -25,20 +25,15 @@ Kỹ sư Robot / Điều khiển & Tự động hoá, xây dựng hệ thống t
 
 ---
 
-## Tổng quan GitHub
+## Tổng quan kỹ thuật
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=default&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
-    <img align="center" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=github_dark&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=default&hide_border=true" />
-    <img align="center" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=github_dark&hide_border=true" />
-  </picture>
-</p>
+| Mảng | Trọng tâm |
+|---|---|
+| **Embedded realtime** | STM32 F1/F4/H7, ESP32/S3, FreeRTOS, DMA, watchdog, bootloader, OTA |
+| **Motion & control** | PID/PIDAW, fuzzy control, motion profile, mecanum IK/FK, odometry, encoder + IMU |
+| **ROS 2 & integration** | TF2, Nav2, mission supervisor, FSM, command arbitration, MCU bridge, diagnostics |
+| **Machine vision** | OpenCV, YOLO, AprilTag, RealSense, ROI, pixel-to-world, multi-camera monitoring |
+| **Industrial connectivity** | UART, USB CDC, CAN, Ethernet, Wi-Fi, MQTT, WebUI, cảm biến công nghiệp |
 
 ---
 
@@ -52,43 +47,29 @@ Trọng tâm của mình là làm cho toàn bộ hệ thống **có tính xác �
 
 Mình dùng GitHub vừa là workspace dự án, vừa là engineering notebook để lưu firmware, robot software, thử nghiệm, diagnostics, integration work và các công cụ tái sử dụng.
 
-### Trọng tâm kỹ thuật
-
-- **Embedded realtime:** STM32 F1/F4/H7, ESP32/S3, FreeRTOS, DMA, timer, encoder, watchdog, bootloader và OTA.
-- **Motion & control:** PID/PIDAW, fuzzy control, motion profile, mecanum IK/FK, odometry, encoder + IMU feedback, swerve và cơ cấu robot.
-- **ROS 2 & integration:** TF2, Nav2, mission supervisor, FSM, command arbitration, MCU bridge, diagnostics và PySide6 engineering tools.
-- **Machine vision:** OpenCV, YOLO, AprilTag, Intel RealSense, ROI processing, pixel-to-world mapping và multi-camera monitoring.
-- **Industrial connectivity:** UART, USB CDC, CAN, Ethernet, Wi-Fi, MQTT, WebUI, cảm biến công nghiệp và remote diagnostics.
-
 ---
 
 ## Một số dự án public tiêu biểu
 
-### Robotics và điều khiển
+### Robotics & điều khiển
 
-<p align="center">
-  <a href="https://github.com/Tunglam0605/TungLamvsRoBo_2025"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsRoBo_2025&theme=transparent&description_lines_count=3" alt="TungLamvsRoBo_2025 repository" /></a>
-  <a href="https://github.com/Tunglam0605/TungLamvsSwerveDriver"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSwerveDriver&theme=transparent&description_lines_count=3" alt="TungLamvsSwerveDriver repository" /></a>
-</p>
+| Project | Trọng tâm kỹ thuật |
+|---|---|
+| [**TungLamvsRoBo_2025**](https://github.com/Tunglam0605/TungLamvsRoBo_2025) | Nền tảng robot thi đấu · motion control · cơ cấu · tích hợp hệ thống |
+| [**TungLamvsSwerveDriver**](https://github.com/Tunglam0605/TungLamvsSwerveDriver) | Điều khiển swerve-drive · động học · tích hợp drivetrain |
+| [**TungLamvsOmniSwerve**](https://github.com/Tunglam0605/TungLamvsOmniSwerve) | Kiến trúc robot omni / swerve và thử nghiệm chuyển động |
+| [**Ros2---Robot**](https://github.com/Tunglam0605/Ros2---Robot) | ROS 2 navigation · integration · điều khiển cấp cao |
 
-<p align="center">
-  <a href="https://github.com/Tunglam0605/TungLamvsOmniSwerve"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsOmniSwerve&theme=transparent&description_lines_count=3" alt="TungLamvsOmniSwerve repository" /></a>
-  <a href="https://github.com/Tunglam0605/Ros2---Robot"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=Ros2---Robot&theme=transparent&description_lines_count=3" alt="Ros2 Robot repository" /></a>
-</p>
+### Embedded & tích hợp công nghiệp
 
-### Embedded và tích hợp công nghiệp
+| Project | Trọng tâm kỹ thuật |
+|---|---|
+| [**TungLamvsSTM32H745I-Discovery**](https://github.com/Tunglam0605/TungLamvsSTM32H745I-Discovery) | STM32H7 · embedded hiệu năng cao · hardware bring-up |
+| [**TungLamvsSickDT50**](https://github.com/Tunglam0605/TungLamvsSickDT50) | Tích hợp cảm biến SICK DT50 và xử lý tín hiệu |
+| [**TungLamvsPosition-STM32F1-USB**](https://github.com/Tunglam0605/TungLamvsPosition-STM32F1-USB) | Điều khiển vị trí STM32F1 với giao tiếp USB |
+| [**TungLamvsRobotHand**](https://github.com/Tunglam0605/TungLamvsRobotHand) | Điều khiển robot arm / actuator và tích hợp cơ cấu |
 
-<p align="center">
-  <a href="https://github.com/Tunglam0605/TungLamvsSTM32H745I-Discovery"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSTM32H745I-Discovery&theme=transparent&description_lines_count=3" alt="STM32H745I Discovery repository" /></a>
-  <a href="https://github.com/Tunglam0605/TungLamvsSickDT50"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSickDT50&theme=transparent&description_lines_count=3" alt="SICK DT50 repository" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Tunglam0605/TungLamvsPosition-STM32F1-USB"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsPosition-STM32F1-USB&theme=transparent&description_lines_count=3" alt="STM32F1 USB position control repository" /></a>
-  <a href="https://github.com/Tunglam0605/TungLamvsRobotHand"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsRobotHand&theme=transparent&description_lines_count=3" alt="Robot Hand repository" /></a>
-</p>
-
-> Một số hệ thống hướng production được duy trì trong repo private, gồm **AprilTag warehouse monitoring, ESP32 industrial gateway, Callbox OTA/WebUI, STM32 bootloader và các nền tảng robot tích hợp**.
+> Một số hệ thống hướng production được duy trì trong repo private, gồm **AprilTag warehouse monitoring**, **ESP32 industrial gateway**, **Callbox OTA/WebUI**, **STM32 bootloader** và **các nền tảng robot tích hợp**.
 
 ---
 
@@ -96,23 +77,18 @@ Mình dùng GitHub vừa là workspace dự án, vừa là engineering notebook 
 
 <div align="center">
 
-<picture>
-  <source media="(max-width: 480px)" srcset="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv&perline=3" />
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv&perline=9" alt="Technical skills" />
-</picture>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv&perline=9" alt="Technical skills" />
 
 <br/><br/>
 
-<p>
-  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/FreeRTOS-2F6F3E?style=flat-square" alt="FreeRTOS" />
-  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
-  <img src="https://img.shields.io/badge/Robotics-F59E0B?style=flat-square" alt="Robotics" />
-  <img src="https://img.shields.io/badge/Automation-16A34A?style=flat-square" alt="Automation" />
-</p>
+<img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+<img src="https://img.shields.io/badge/FreeRTOS-2F6F3E?style=flat-square" alt="FreeRTOS" />
+<img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+<img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+<img src="https://img.shields.io/badge/Robotics-F59E0B?style=flat-square" alt="Robotics" />
+<img src="https://img.shields.io/badge/Automation-16A34A?style=flat-square" alt="Automation" />
 
 </div>
 
@@ -144,11 +120,11 @@ Mình dùng GitHub vừa là workspace dự án, vừa là engineering notebook 
 
 ## Liên hệ
 
-<p>
-  <a href="mailto:tunglam652004@gmail.com"><strong>Email</strong></a>
-  ·
-  <a href="https://github.com/Tunglam0605"><strong>GitHub</strong></a>
-</p>
+<a href="mailto:tunglam652004@gmail.com"><strong>Email</strong></a>
+·
+<a href="https://github.com/Tunglam0605"><strong>GitHub</strong></a>
+
+<br/><br/>
 
 **Xây cả hệ robot. Kiểm chứng từng tầng. Liên tục cải tiến.**
 
