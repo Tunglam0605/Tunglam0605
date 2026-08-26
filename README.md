@@ -1,290 +1,157 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Tung Lam Automation — Robotics Engineer" />
+<img src="https://github.com/Tunglam0605.png" width="140" alt="Nguyễn Khắc Tùng Lâm" />
 
-<br/>
+# Nguyễn Khắc Tùng Lâm
 
-[**English**](./README.md) &nbsp;·&nbsp; [**Tiếng Việt**](./README_VI.md)
+### Robotics · Embedded Realtime · ROS 2 · Machine Vision
 
-</div>
+Robotics / Control & Automation Engineer building practical systems from **MCU realtime control to perception, communication, diagnostics, and full robot integration**.
 
-<br/>
+<p>
+  <a href="https://github.com/Tunglam0605"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:tunglam652004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
----
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Tunglam0605&style=flat-square&color=0ea5e9" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Based_in-Vietnam-da251d?style=flat-square" alt="Based in Vietnam" />
+  <img src="https://img.shields.io/badge/Role-Robotics_Engineer-2563EB?style=flat-square" alt="Robotics Engineer" />
+</p>
 
-<div align="center">
-
-## 01 · ENGINEERING PROFILE
-
-**Nguyễn Khắc Tùng Lâm — Robotics / Control & Automation Engineer**
-
-I build real robotic systems with emphasis on **realtime behavior, system integration, observability and long-term maintainability**.
-
-`Architecture First` · `Realtime` · `Robustness` · `Diagnostics` · `System Integration`
-
-</div>
-
----
-
-<div align="center">
-
-## 02 · SYSTEM ARCHITECTURE
-
-From perception and high-level coordination down to deterministic MCU control.
-
-<br/>
-
-<img src="./assets/system-stack.svg" width="100%" alt="Robotics system architecture" />
+[**English**](./README.md) · [**Tiếng Việt**](./README_VI.md)
 
 </div>
 
 ---
 
-<div align="center">
+## GitHub overview
 
-## 03 · CORE ENGINEERING STACK
-
-A balanced stack across embedded control, robotics software, motion and perception.
-
-</div>
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-
-### EMBEDDED & REALTIME
-
-**Deterministic firmware and hardware interfaces**
-
-`STM32 F1/F4/H7` · `ESP32/S3`<br/>
-`C/C++` · `FreeRTOS`<br/>
-`DMA` · `UART` · `USB CDC` · `CAN`<br/>
-`ADC` · `Timers` · `Encoders`<br/>
-`Watchdog` · `Bootloader` · `OTA`
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### MOTION & CONTROL
-
-**Closed-loop motion for mobile robots and mechanisms**
-
-`PID / PIDAW` · `Fuzzy Control`<br/>
-`Velocity / Position Control`<br/>
-`Motion Profile` · `Odometry`<br/>
-`Mecanum IK/FK` · `Omni/Swerve`<br/>
-`Encoder + IMU` · `Robot Arm`
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-
-### ROS 2 & INTEGRATION
-
-**Distributed robot software and supervisory control**
-
-`ROS 2` · `TF2` · `Nav2`<br/>
-`Mission Supervisor` · `FSM`<br/>
-`Command Arbitration`<br/>
-`MCU Bridge` · `Diagnostics`<br/>
-`PySide6 Engineering Tools`
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### VISION & SENSING
-
-**Perception connected to physical robot behavior**
-
-`OpenCV` · `YOLO` · `AprilTag`<br/>
-`Intel RealSense` · `ROI`<br/>
-`Pixel → World Mapping`<br/>
-`Multi-camera Monitoring`<br/>
-`SICK / ToF Sensors`
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=default&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
+    <img align="center" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Tunglam0605&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=345" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=github_dark&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=default&hide_border=true" />
+    <img align="center" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=Tunglam0605&layout=compact&langs_count=8&card_width=345&theme=github_dark&hide_border=true" />
+  </picture>
+</p>
 
 ---
 
-<div align="center">
+## About me
 
-## 04 · SELECTED ENGINEERING WORK
+I enjoy engineering **complete robotic systems rather than isolated modules**:
 
-Public repositories that represent different layers of my robotics stack.
+> **Sensors & Perception → ROS 2 / SBC → Mission & Supervisory Control → Communication → STM32 Realtime Control → Motors & Mechanisms**
 
-</div>
+My work is centered on making the whole system **deterministic, observable, fail-safe, and maintainable** — not only making individual modules run.
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
+I use GitHub as both a project workspace and an engineering notebook for firmware, robot software, experiments, diagnostics, integration work, and reusable tooling.
 
-### [TungLamvsRoBo_2025](https://github.com/Tunglam0605/TungLamvsRoBo_2025)
-**Competition Robot Platform**
+### Engineering focus
 
-Motion control · mechanisms · system integration
+- **Embedded realtime:** STM32 F1/F4/H7, ESP32/S3, FreeRTOS, DMA, timers, encoders, watchdogs, bootloader and OTA.
+- **Motion and control:** PID/PIDAW, fuzzy control, motion profiles, mecanum IK/FK, odometry, encoder + IMU feedback, swerve and robot mechanisms.
+- **ROS 2 and integration:** TF2, Nav2, mission supervisors, FSMs, command arbitration, MCU bridges, diagnostics and PySide6 engineering tools.
+- **Machine vision:** OpenCV, YOLO, AprilTag, Intel RealSense, ROI processing, pixel-to-world mapping and multi-camera monitoring.
+- **Industrial connectivity:** UART, USB CDC, CAN, Ethernet, Wi-Fi, MQTT, WebUI, industrial sensors and remote diagnostics.
 
-</td>
-<td width="50%" align="center" valign="top">
+---
 
-### [TungLamvsSwerveDriver](https://github.com/Tunglam0605/TungLamvsSwerveDriver)
-**Swerve Drive Control Stack**
+## Selected public engineering projects
 
-Kinematics · embedded control · drivetrain integration
+### Robotics and control
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
+<p align="center">
+  <a href="https://github.com/Tunglam0605/TungLamvsRoBo_2025"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsRoBo_2025&theme=transparent&description_lines_count=3" alt="TungLamvsRoBo_2025 repository" /></a>
+  <a href="https://github.com/Tunglam0605/TungLamvsSwerveDriver"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSwerveDriver&theme=transparent&description_lines_count=3" alt="TungLamvsSwerveDriver repository" /></a>
+</p>
 
-### [TungLamvsOmniSwerve](https://github.com/Tunglam0605/TungLamvsOmniSwerve)
-**Mobile Robot Architecture**
+<p align="center">
+  <a href="https://github.com/Tunglam0605/TungLamvsOmniSwerve"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsOmniSwerve&theme=transparent&description_lines_count=3" alt="TungLamvsOmniSwerve repository" /></a>
+  <a href="https://github.com/Tunglam0605/Ros2---Robot"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=Ros2---Robot&theme=transparent&description_lines_count=3" alt="Ros2 Robot repository" /></a>
+</p>
 
-Omni / swerve · motion experiments · control
+### Embedded and industrial integration
 
-</td>
-<td width="50%" align="center" valign="top">
+<p align="center">
+  <a href="https://github.com/Tunglam0605/TungLamvsSTM32H745I-Discovery"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSTM32H745I-Discovery&theme=transparent&description_lines_count=3" alt="STM32H745I Discovery repository" /></a>
+  <a href="https://github.com/Tunglam0605/TungLamvsSickDT50"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsSickDT50&theme=transparent&description_lines_count=3" alt="SICK DT50 repository" /></a>
+</p>
 
-### [Ros2---Robot](https://github.com/Tunglam0605/Ros2---Robot)
-**ROS 2 Robot Workspace**
+<p align="center">
+  <a href="https://github.com/Tunglam0605/TungLamvsPosition-STM32F1-USB"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsPosition-STM32F1-USB&theme=transparent&description_lines_count=3" alt="STM32F1 USB position control repository" /></a>
+  <a href="https://github.com/Tunglam0605/TungLamvsRobotHand"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Tunglam0605&repo=TungLamvsRobotHand&theme=transparent&description_lines_count=3" alt="Robot Hand repository" /></a>
+</p>
 
-Navigation · integration · high-level control
+> Some production-oriented systems are maintained in private repositories, including **AprilTag warehouse monitoring, ESP32 industrial gateways, Callbox OTA/WebUI, STM32 bootloaders, and integrated robot platforms**.
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
+---
 
-### [TungLamvsSTM32H745I-Discovery](https://github.com/Tunglam0605/TungLamvsSTM32H745I-Discovery)
-**High-Performance Embedded Development**
-
-STM32H7 · realtime firmware · hardware bring-up
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### [TungLamvsSickDT50](https://github.com/Tunglam0605/TungLamvsSickDT50)
-**Industrial Sensor Integration**
-
-SICK DT50 · signal handling · automation interface
-
-</td>
-</tr>
-</table>
+## Technical toolbox
 
 <div align="center">
 
-**Private production-oriented work**  
-AprilTag warehouse monitoring · ESP32 industrial gateways · Callbox OTA/WebUI · STM32 bootloaders · robot integration platforms
+<picture>
+  <source media="(max-width: 480px)" srcset="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv&perline=3" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv&perline=9" alt="Technical skills" />
+</picture>
+
+<br/><br/>
+
+<p>
+  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/FreeRTOS-2F6F3E?style=flat-square" alt="FreeRTOS" />
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+  <img src="https://img.shields.io/badge/Robotics-F59E0B?style=flat-square" alt="Robotics" />
+  <img src="https://img.shields.io/badge/Automation-16A34A?style=flat-square" alt="Automation" />
+</p>
 
 </div>
 
 ---
 
-<div align="center">
+## Engineering principles
 
-## 05 · ENGINEERING APPROACH
+- **Understand the complete system:** interfaces, timing, constraints, operating conditions and failure modes come first.
+- **Design for observability:** logs, telemetry, health states and reproducible tests should make failures explainable.
+- **Prefer safe failure modes:** timeouts, validation, watchdogs, recovery paths and conservative defaults are part of the design.
+- **Measure before optimizing:** performance and control decisions should be based on data, not assumptions.
+- **Keep architecture maintainable:** modules need clear ownership, stable interfaces and enough documentation for long-term work.
 
-The same principles are applied from MCU firmware to complete robotic systems.
+---
 
-</div>
+## Robotics experience
 
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-### DETERMINISTIC
-Predictable realtime behavior and bounded execution.
-
-</td>
-<td width="34%" align="center" valign="top">
-
-### OBSERVABLE
-Logs, telemetry and health states explain failures.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### FAIL-SAFE
-Communication loss and invalid states have defined behavior.
-
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-
-### MODULAR
-Clear responsibilities and stable interfaces between modules.
-
-</td>
-<td width="34%" align="center" valign="top">
-
-### MEASURED
-Engineering decisions are driven by data and testing.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### MAINTAINABLE
-Systems remain understandable months after deployment.
-
-</td>
-</tr>
-</table>
+- 🤖 **Robocon Vietnam** — national-level competition experience across 2024–2026.
+- 🏆 **Robot Treasure Hunt 2025** — First Prize.
+- 🥈 **UNETI Robotic 2025** — Second Prize.
+- 🥇 **RoboBall Challenge 2024** — First Prize.
+- 🥈 **Robot Pick & Place 2024** — Second Prize.
+- 🎯 **Pickleball Robot 2024** — Impressive Design Award.
+- 👨‍🏫 Technical mentoring and robotics team support.
 
 ---
 
 <div align="center">
 
-## 06 · EXPERIENCE & CONTACT
+## Contact
 
-</div>
+<p>
+  <a href="mailto:tunglam652004@gmail.com"><strong>Email</strong></a>
+  ·
+  <a href="https://github.com/Tunglam0605"><strong>GitHub</strong></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
+**Build the whole robot. Verify every layer. Keep improving.**
 
-### ROBOTICS EXPERIENCE
-
-**Robocon Vietnam**  
-National-level experience · 2024–2026
-
-**Robot Treasure Hunt 2025**  
-🥇 First Prize
-
-**UNETI Robotic 2025**  
-🥈 Second Prize
-
-**RoboBall Challenge 2024**  
-🥇 First Prize
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### CONTACT
-
-**Nguyễn Khắc Tùng Lâm**  
-Robotics / Control & Automation Engineer
-
-📧 **tunglam652004@gmail.com**
-
-💻 [**github.com/Tunglam0605**](https://github.com/Tunglam0605)
-
-<br/>
-
-**Tùng Lâm Automation**  
-`Build · Measure · Debug · Improve`
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-**Robotics · Embedded Realtime · ROS 2 · Machine Vision · System Integration**
+<sub>Realtime Control · ROS 2 · Machine Vision · System Integration</sub>
 
 </div>
