@@ -1,115 +1,42 @@
-<div align="center">
+# Xin chào, tôi là Tùng Lâm 👋
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Nguyễn Khắc Tùng Lâm — Robotics & Embedded Systems Engineer" />
+**Kỹ sư Robotics & Hệ thống nhúng | Tùng Lâm Automation**
 
-<br />
+Tôi xây dựng các hệ thống robot thực tế, từ firmware STM32 realtime và điều khiển chuyển động đến ROS 2, thị giác máy và truyền thông công nghiệp. Tôi tốt nghiệp ngành Điều khiển & Tự động hóa tại **UNETI** năm 2026 và hiện đang học cao học cùng chuyên ngành.
 
-[![Email](https://img.shields.io/badge/EMAIL-0E7490?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tunglam652004@gmail.com)
-[![GitHub](https://img.shields.io/badge/PROJECTS-0E7490?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tunglam0605?tab=repositories)
+[**Repositories**](https://github.com/Tunglam0605?tab=repositories) · [**Email**](mailto:tunglam652004@gmail.com) · [**English**](./README.md)
 
-[English](./README.md) &nbsp;·&nbsp; [Tiếng Việt](./README_VI.md)
+## Lĩnh vực kỹ thuật
 
-<sub>Thiết kế hệ thống · Điều khiển realtime · Tích hợp robot</sub>
+- **Embedded:** STM32 F1/F4/H7, ESP32, FreeRTOS, Zephyr, task realtime, DMA và OTA.
+- **Robotics:** robot mecanum và robot di động, PID/Fuzzy PID, động học, odometry, ROS 2 / micro-ROS.
+- **Vision & Integration:** OpenCV, YOLO, AprilTag, CANopen, RS485, Modbus và MQTT.
 
-</div>
+## Phong cách kỹ thuật
 
-## 01 // ENGINEERING PROFILE · Về tôi
+> Kiến trúc trước code. Kiểm chứng trước phát hành.
 
-Tôi phát triển hệ thống robot từ firmware, điều khiển chuyển động, thị giác máy đến truyền thông công nghiệp — kết nối vi điều khiển, SBC và phần mềm robot cấp cao thành một hệ thống hoàn chỉnh.
+`Gateway → Logic Center → Real-time Control → BSP / Drivers`
 
-**Kỹ sư Điều khiển & Tự động hóa** · Tốt nghiệp UNETI (2026) · Hiện đang học cao học.
+Tôi thiết kế dựa trên **SOLID, phân quyền rõ ràng, trừu tượng hóa phần cứng và tính xác định realtime**. Ưu tiên module nhỏ, tái sử dụng được, không over-engineering và nghiệm thu trên phần cứng thực tế thay vì chỉ dừng ở Build PASS.
 
-<table>
-<tr>
-<td width="50%" valign="top"><h3>01 · Embedded & Realtime</h3>STM32 F1/F4/H7 · ESP32 · FreeRTOS · Zephyr<br />Thiết kế task, DMA, IPC, watchdog, bootloader và OTA.</td>
-<td width="50%" valign="top"><h3>02 · Robotics & Điều khiển</h3>Mecanum · Omni · Swerve · PID / Fuzzy PID<br />Động học, quỹ đạo, encoder / IMU và odometry.</td>
-</tr>
-<tr>
-<td valign="top"><h3>03 · ROS 2 & Thị giác</h3>ROS 2 · micro-ROS · OpenCV · YOLO · AprilTag<br />Navigation, tích hợp cảm biến và phần mềm robot.</td>
-<td valign="top"><h3>04 · Tích hợp công nghiệp</h3>CANopen · RS485 · Modbus · MQTT · Ethernet<br />Giao tiếp hệ thống, diagnostics và vòng đời firmware.</td>
-</tr>
-</table>
+## Dự án tiêu biểu
 
-## 02 // PROJECT LAB · Dự án tiêu biểu
+- **[STM32 micro-ROS](https://github.com/Tunglam0605/STM32-micro-ROS)** · Firmware nghiên cứu STM32F407 với task 1 kHz độc lập; đang nghiệm thu phần cứng.
+- **[FuzzyPID](https://github.com/Tunglam0605/TungLam-FuzzyPID)** · Thư viện PID và fuzzy gain scheduling độc lập phần cứng.
+- **[OmniMecanum 4WD](https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD)** · Thư viện điều khiển đế robot bốn bánh tái sử dụng.
+- **[ROS 2 Robot](https://github.com/Tunglam0605/Ros2---Robot)** · Navigation và tích hợp phần mềm robot.
+- **[Remote Workstation MCP](https://github.com/Tunglam0605/remote-workstation-mcp)** · Quy trình kỹ thuật từ xa có phân quyền.
+- **[Engineering Agent Stack](https://github.com/Tunglam0605/engineering-agent-stack)** · Điều phối AI Engineering theo vai trò và kiểm chứng độc lập.
 
-<div align="center">
+## Công nghệ & công cụ
 
-<a href="https://github.com/Tunglam0605/STM32-micro-ROS"><img src="./assets/project-01.svg" width="48%" alt="STM32F407 research firmware with independent 1 kHz task; hardware qualification ongoing" /></a>
-<a href="https://github.com/Tunglam0605/TungLam-FuzzyPID"><img src="./assets/project-02.svg" width="48%" alt="Hardware-independent PID and fuzzy gain scheduling" /></a>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,ros,opencv,linux,git,docker&perline=8" alt="C, C++, Python, ROS, OpenCV, Linux, Git, Docker" />
 
-<a href="https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD"><img src="./assets/project-03.svg" width="48%" alt="Four-wheel mecanum and omni control library" /></a>
-<a href="https://github.com/Tunglam0605/Ros2---Robot"><img src="./assets/project-04.svg" width="48%" alt="ROS 2 navigation and integration" /></a>
+`STM32` · `ESP32` · `FreeRTOS` · `Zephyr` · `micro-ROS` · `Keil` · `CubeMX` · `ESP-IDF`
 
-<a href="https://github.com/Tunglam0605/remote-workstation-mcp"><img src="./assets/project-05.svg" width="48%" alt="Policy-controlled remote engineering workflows" /></a>
-<a href="https://github.com/Tunglam0605/engineering-agent-stack"><img src="./assets/project-06.svg" width="48%" alt="AI engineering orchestration and independent verification" /></a>
+## Hành trình
 
-</div>
-
-[Xem toàn bộ repository →](https://github.com/Tunglam0605?tab=repositories)
-
-STM32-micro-ROS đang tiếp tục nghiệm thu phần cứng. Firmware robot công nghiệp, chuyển đổi RTOS và tích hợp private chỉ được mô tả ở mức lĩnh vực; chi tiết triển khai nội bộ không công khai.
-
-## 03 // SYSTEM ARCHITECTURE · Phong cách kỹ thuật
-
-<img src="./assets/firmware-architecture.svg" width="100%" alt="Kiến trúc tham chiếu: host, gateway, logic center, control, BSP; phản hồi cảm biến và bảo vệ độc lập." />
-
-> **Kiến trúc trước code. Trách nhiệm rõ ràng. Nghiệm thu thực tế.**
-
-- **Thiết kế trước triển khai:** xác định interface, timing, bộ nhớ và tình huống lỗi.
-- **Tập trung quyết định, phân tán thực thi:** Logic sở hữu trạng thái; Control sở hữu quyền điều khiển; Driver sở hữu truy cập phần cứng.
-- **Đảm bảo tính xác định realtime:** tách công việc blocking; sử dụng task điều khiển 1 kHz khi phù hợp.
-- **SOLID, không over-engineering:** trách nhiệm rõ, module tái sử dụng, giao diện có giới hạn.
-- **Kiểm chứng trước phát hành:** build, đo, test, nghiệm thu phần cứng; thiết kế bảo vệ độc lập khi cần.
-
-Sơ đồ là kiến trúc tham chiếu, không áp dụng máy móc cho mọi dự án. Tần số task và cơ chế an toàn phụ thuộc ứng dụng.
-
-## 04 // TECH STACK · Công nghệ
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,docker,qt,opencv&perline=8" alt="C, C++, Python, Linux, Git, Docker, Qt and OpenCV" />
-
-<br />
-
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-24734C?style=flat-square)
-![Zephyr](https://img.shields.io/badge/Zephyr-6554C0?style=flat-square)
-![ROS2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
-![microROS](https://img.shields.io/badge/micro--ROS-334E68?style=flat-square)
-
-</div>
-
-<div align="center"><sub>Keil MDK · STM32CubeMX · ESP-IDF · CMake · West · GDB · OpenOCD · ST-Link</sub></div>
-
-## 05 // JOURNEY · Hành trình
-
-**2026 – nay** · Cao học Điều khiển & Tự động hóa — UNETI  
-**2022 – 2026** · Tốt nghiệp đại học ngành Điều khiển & Tự động hóa — UNETI  
-**2025 – 2026** · Học bổng Toyota  
-**2024 – 2026** · Robocon Việt Nam — kinh nghiệm thi đấu cấp quốc gia; đội trưởng năm 2026  
-
-<details>
-<summary><b>Thành tích Robotics & mentoring</b></summary>
-
-- Robot Truy Tìm Kho Báu 2025 — Giải Nhất.
-- UNETI Robotic Contest 2025 — Giải Nhì.
-- RoboBall Challenge 2024 — Giải Nhất.
-- Robot Gắp Vật 2024 — Giải Nhì.
-- Robot Pickleball 2024 — Giải Thiết kế ấn tượng.
-- Phát triển đội nhóm robotics và mentoring kỹ thuật.
-
-</details>
-
-**Định hướng hiện tại:** kiến trúc firmware Zephyr native, nền tảng điều khiển robot tái sử dụng, micro-ROS, regression test tự động, hardware-in-the-loop và AI Engineering.
-
----
-
-<div align="center">
-
-**TÙNG LÂM AUTOMATION**
+Robocon Việt Nam (2024–2026) · Đội trưởng (2026) · Học bổng Toyota (2025–2026) · Mentoring Robotics.
 
 *Xây cả hệ thống. Kiểm chứng từng tầng. Liên tục cải tiến.*
-
-Việt Nam · [Liên hệ](mailto:tunglam652004@gmail.com)
-
-</div>
