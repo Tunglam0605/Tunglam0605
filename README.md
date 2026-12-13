@@ -1,144 +1,145 @@
 <div align="center">
 
-<img src="https://github.com/Tunglam0605.png" width="112" alt="Tùng Lâm Automation" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Nguyễn Khắc Tùng Lâm — Robotics & Embedded Systems Engineer" />
 
-# Nguyễn Khắc Tùng Lâm
+<br />
+
+[![Email](https://img.shields.io/badge/EMAIL-25364B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tunglam652004@gmail.com)
+[![GitHub](https://img.shields.io/badge/PROJECTS-25364B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tunglam0605?tab=repositories)
+
+[English](./README.md) &nbsp;·&nbsp; [Tiếng Việt](./README_VI.md)
+
+</div>
+
+## Engineering real systems
+
+I build robotic systems across firmware, motion control, perception and industrial communication — connecting microcontrollers, SBCs and higher-level robot software into a complete system.
+
+**Control & Automation Engineer** · UNETI graduate (2026) · Currently pursuing postgraduate studies.
+
+<table>
+<tr>
+<td width="50%" valign="top"><h3>01 · Embedded & Real-time</h3>STM32 F1/F4/H7 · ESP32 · FreeRTOS · Zephyr<br />Task design, DMA, IPC, watchdogs, bootloaders and OTA.</td>
+<td width="50%" valign="top"><h3>02 · Robotics & Control</h3>Mecanum · Omni · Swerve · PID / Fuzzy PID<br />Kinematics, motion profiles, encoder / IMU feedback and odometry.</td>
+</tr>
+<tr>
+<td valign="top"><h3>03 · ROS 2 & Perception</h3>ROS 2 · micro-ROS · OpenCV · YOLO · AprilTag<br />Navigation, sensor integration and robot software.</td>
+<td valign="top"><h3>04 · Industrial Integration</h3>CANopen · RS485 · Modbus · MQTT · Ethernet<br />System interfaces, diagnostics and firmware lifecycle.</td>
+</tr>
+</table>
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tunglam0605/STM32-micro-ROS">Real-time MCU × ROS 2</a></h3>
+<p>STM32F407 research firmware with an independent 1 kHz task. Hardware qualification ongoing.</p>
+<sub><b>STM32 · FreeRTOS · ROS 2</b></sub><br />
+<a href="https://github.com/Tunglam0605/STM32-micro-ROS">Explore repository &rarr;</a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tunglam0605/TungLam-FuzzyPID">Reusable control algorithms</a></h3>
+<p>Hardware-independent PID and fuzzy gain scheduling, with filtering and anti-windup.</p>
+<sub><b>C/C++ · Control</b></sub><br />
+<a href="https://github.com/Tunglam0605/TungLam-FuzzyPID">Explore repository &rarr;</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD">Mobile robot foundations</a></h3>
+<p>Reusable mecanum / omni four-wheel control library for Arduino Mega.</p>
+<sub><b>Kinematics · Arduino</b></sub><br />
+<a href="https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD">Explore repository &rarr;</a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tunglam0605/Ros2---Robot">Robot software integration</a></h3>
+<p>ROS 2 navigation and integration of high-level robot control.</p>
+<sub><b>ROS 2 · Navigation</b></sub><br />
+<a href="https://github.com/Tunglam0605/Ros2---Robot">Explore repository &rarr;</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tunglam0605/remote-workstation-mcp">Remote Workstation MCP</a></h3>
+<p>Policy-controlled engineering workstations, diagnostics and structured workflows.</p>
+<sub><b>MCP · Engineering Tools</b></sub><br />
+<a href="https://github.com/Tunglam0605/remote-workstation-mcp">Explore repository &rarr;</a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tunglam0605/engineering-agent-stack">Engineering Agent Stack</a></h3>
+<p>AI engineering orchestration with bounded writes and independent verification.</p>
+<sub><b>AI Agents · Automation</b></sub><br />
+<a href="https://github.com/Tunglam0605/engineering-agent-stack">Explore repository &rarr;</a>
+</td>
+</tr>
+</table>
+
+[Explore all repositories →](https://github.com/Tunglam0605?tab=repositories)
+
+Industrial robot firmware, RTOS migration and private integrations are described only at a high level; internal implementations remain private.
+
+## How I engineer
+
+<img src="./assets/firmware-architecture.svg" width="100%" alt="Reference architecture: host, gateway, logic center, control, BSP; sensor feedback and independent safety paths." />
+
+> **Architecture first. Clear ownership. Real hardware validation.**
+
+- **Design before implementation:** define interfaces, timing, memory constraints and failure modes.
+- **Centralize decisions, distribute execution:** logic owns state; control owns actuation; drivers own hardware access.
+- **Keep real-time paths deterministic:** isolate blocking work and use 1 kHz control tasks where justified.
+- **SOLID, not over-engineered:** prefer clear responsibilities, portable modules and bounded interfaces.
+- **Evidence before release:** build, measure, test and validate on hardware; design independent safety paths where required.
+
+The diagram is a reference pattern, not a universal architecture. Task rates and safety mechanisms depend on the application.
+
+## Technology stack
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,docker,qt,opencv&perline=8" alt="C, C++, Python, Linux, Git, Docker, Qt and OpenCV" />
+
+<br />
+
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-24734C?style=flat-square)
+![Zephyr](https://img.shields.io/badge/Zephyr-6554C0?style=flat-square)
+![ROS2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![microROS](https://img.shields.io/badge/micro--ROS-334E68?style=flat-square)
+
+</div>
+
+<div align="center"><sub>Keil MDK · STM32CubeMX · ESP-IDF · CMake · West · GDB · OpenOCD · ST-Link</sub></div>
+
+## Journey & milestones
+
+**2026 – present** · Postgraduate studies, Control & Automation Engineering — UNETI  
+**2022 – 2026** · Control & Automation Engineering degree — UNETI  
+**2025 – 2026** · Toyota Scholarship  
+**2024 – 2026** · Robocon Vietnam — national-level competition experience; team leader in 2026  
+
+<details>
+<summary><b>Robotics awards & mentoring</b></summary>
+
+- Robot Treasure Hunt 2025 — First Prize.
+- UNETI Robotic Contest 2025 — Second Prize.
+- RoboBall Challenge 2024 — First Prize.
+- Robot Pick & Place 2024 — Second Prize.
+- Pickleball Robot 2024 — Impressive Design Award.
+- Robotics team development and technical mentoring.
+
+</details>
+
+**Currently exploring:** Zephyr-native firmware architecture, reusable robot control platforms, micro-ROS integration, automated regression and hardware-in-the-loop testing, and AI-assisted engineering workflows.
+
+---
+
+<div align="center">
 
 **TÙNG LÂM AUTOMATION**
 
-### Robotics & Embedded Systems Engineer
+*Build the whole system. Verify every layer. Keep improving.*
 
-Real-time firmware · Industrial automation · ROS 2 · Machine vision
-
-*From microcontroller-level control to complete robotic systems.*
-
-[![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)](https://www.st.com/stm32)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-24734C?style=flat-square)
-![Zephyr](https://img.shields.io/badge/Zephyr_RTOS-6554C0?style=flat-square)
-![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-
-[English](./README.md) · [Tiếng Việt](./README_VI.md) · [Email](mailto:tunglam652004@gmail.com) · [Repositories](https://github.com/Tunglam0605?tab=repositories)
-
-</div>
-
----
-
-## 01 / About me
-
-I am a Control & Automation Engineer focused on building real robotic systems: embedded firmware, motion control, industrial communication, perception and system integration.
-
-I graduated from the University of Economics – Technology for Industries (UNETI) in 2026 and am continuing postgraduate studies in Control & Automation Engineering.
-
-My engineering philosophy is simple: **architecture first, clear ownership, deterministic execution, and validation on real hardware.** I aim to build systems that remain understandable, testable and maintainable as they grow.
-
-| Core engineering focus | What I work on |
-| :--- | :--- |
-| **Real-time embedded systems** | STM32 F1/F4/H7, ESP32, FreeRTOS, Zephyr, task scheduling, DMA, watchdogs and firmware lifecycle |
-| **Robotics & motion control** | Mecanum, omni and swerve platforms, PID/Fuzzy PID, kinematics, odometry, encoders and IMUs |
-| **Robot software & perception** | ROS 2, micro-ROS, Nav2, OpenCV, YOLO, AprilTag and depth cameras |
-| **Industrial integration** | CAN/CANopen, RS485, Modbus, UART, USB CDC, Ethernet, MQTT, diagnostics and OTA |
-| **Engineering automation** | AI-assisted development, remote workstation orchestration, reusable tooling and verification workflows |
-
-## 02 / How I design firmware
-
-A reference architecture for my real-time robot projects. The actual task rates, IPC mechanisms and safety boundaries depend on hardware and application requirements.
-
-```mermaid
-flowchart TD
-    HOST["PC / SBC / ROS 2 / HMI"] <-->|Commands and telemetry| GW["Gateway / Protocol"]
-    GW <-->|Validated commands / state| LC["Logic Center - State and arbitration"]
-    SENSOR["Sensor acquisition"] --> LC
-    LC -->|Authorized setpoints| CTRL["Real-time Control - PID / Kinematics"]
-    SENSOR -->|Measurement feedback| CTRL
-    CTRL --> BSP["BSP / Drivers / HAL"]
-    BSP --> HW["Actuators and hardware"]
-    HW --> SENSOR
-    SAFE["Independent safety interlocks / timeouts"] --> CTRL
-    SAFE --> HW
-    LC -->|State snapshot| DIAG["Diagnostics / Services"]
-```
-
-| Principle | Engineering intent |
-| :--- | :--- |
-| Architecture first | Define timing, resources, interfaces and failure modes before implementation. |
-| Single responsibility & ownership | Keep business decisions, control execution, communication and hardware access separate. |
-| Real-time by design | Separate deterministic control from blocking communication and services; use 1 kHz control tasks where justified. |
-| Safety by design | Validate commands, enforce timeouts and retain independent safety paths where required. |
-| Hardware independence | Keep application logic portable across board and MCU implementations. |
-| SOLID, not over-engineered | Use abstractions when they reduce coupling or improve verification. |
-| Evidence before release | Build, test, measure, review and validate the actual system before claiming readiness. |
-
-## 03 / Featured public projects
-
-### Robotics & embedded control
-
-| Repository | Engineering focus |
-| :--- | :--- |
-| [**STM32-micro-ROS**](https://github.com/Tunglam0605/STM32-micro-ROS) | STM32F407 + FreeRTOS + ROS 2 research firmware with an independent 1 kHz task; hardware qualification remains ongoing. |
-| [**TungLam-OmniMecanum-4WD**](https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD) | Reusable Arduino Mega library for four-wheel mecanum and omni robot bases. |
-| [**TungLam-FuzzyPID**](https://github.com/Tunglam0605/TungLam-FuzzyPID) | Hardware-independent PID and fuzzy gain scheduling library, with filtering and anti-windup. |
-| [**TungLamvsSwerveDriver**](https://github.com/Tunglam0605/TungLamvsSwerveDriver) | Swerve-drive control, kinematics and drivetrain integration. |
-| [**Ros2---Robot**](https://github.com/Tunglam0605/Ros2---Robot) | ROS 2 robot integration, navigation and higher-level control. |
-| [**TungLamvsRoBo_2025**](https://github.com/Tunglam0605/TungLamvsRoBo_2025) | Competition robotics, motion control and mechanism integration. |
-
-### Engineering tools & automation
-
-| Repository | Engineering focus |
-| :--- | :--- |
-| [**Remote Workstation MCP**](https://github.com/Tunglam0605/remote-workstation-mcp) | Policy-controlled remote engineering workstation platform, diagnostics and structured workflows. |
-| [**Engineering Agent Stack**](https://github.com/Tunglam0605/engineering-agent-stack) | AI engineering orchestration with focused roles, bounded writes and independent verification. |
-| [**TungLam-DriverPID-UART**](https://github.com/Tunglam0605/TungLam-DriverPID-UART) | Reusable UART motor-control interface library. |
-| [**TungLamvsSickDT50**](https://github.com/Tunglam0605/TungLamvsSickDT50) | Industrial distance-sensor integration. |
-
-> Other work includes industrial mobile robot firmware, RTOS migration, embedded IoT and system integration. Private and company-related implementations are intentionally not linked or disclosed here.
-
-## 04 / Technical toolbox
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode,qt,opencv,docker&perline=10" alt="C, C++, Python, Linux, Git, GitHub, VS Code, Qt, OpenCV, Docker" />
-
-</div>
-
-| Layer | Technologies |
-| :--- | :--- |
-| MCU & SBC | STM32 F1/F4/H7 · ESP32/S3 · Raspberry Pi · Jetson |
-| Firmware & RTOS | STM32 HAL / SPL · FreeRTOS · Zephyr · ESP-IDF · CMSIS |
-| Control | PID · Fuzzy PID · motion profiles · kinematics · odometry |
-| Robotics & vision | ROS 2 · micro-ROS · Nav2 · TF2 · OpenCV · YOLO · AprilTag |
-| Connectivity | CAN/CANopen · UART · SPI · I2C · RS485 · Modbus · MQTT · USB CDC |
-| Development & validation | Keil MDK · STM32CubeMX · CMake · West · Git · GDB · OpenOCD · ST-Link |
-
-## 05 / Current engineering direction
-
-- Develop reusable embedded control architectures for mobile robots.
-- Deepen Zephyr-native driver, kernel and Devicetree integration.
-- Bridge deterministic MCU control with ROS 2 and micro-ROS.
-- Strengthen regression testing, hardware-in-the-loop validation and measurable real-time performance.
-- Build AI-assisted engineering tools with explicit ownership, reproducibility and verification.
-
-## 06 / Education & robotics journey
-
-| Milestone | Experience |
-| :--- | :--- |
-| **2026 – present** | Postgraduate studies in Control & Automation Engineering, UNETI |
-| **2022 – 2026** | Undergraduate degree in Control & Automation Engineering, UNETI |
-| **2025 – 2026** | Toyota Scholarship |
-| **2024 – 2026** | Robocon Vietnam — national-level competition experience; team leader in 2026 |
-| **2025** | Robot Treasure Hunt — First Prize; UNETI Robotic Contest — Second Prize |
-| **2024** | RoboBall — First Prize; Robot Pick & Place — Second Prize; Pickleball Robot — Impressive Design Award |
-
-Robotics team development, technical mentoring and hands-on hardware integration are important parts of my engineering journey.
-
----
-
-<div align="center">
-
-### Architecture before code. Evidence before claims.
-
-Build the whole system. Verify every layer. Keep improving.
-
-**Tùng Lâm Automation** · Vietnam · [Get in touch](mailto:tunglam652004@gmail.com)
+Vietnam · [Get in touch](mailto:tunglam652004@gmail.com)
 
 </div>
