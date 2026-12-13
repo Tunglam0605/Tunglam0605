@@ -4,14 +4,16 @@
 
 <br />
 
-[![Email](https://img.shields.io/badge/EMAIL-25364B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tunglam652004@gmail.com)
-[![GitHub](https://img.shields.io/badge/PROJECTS-25364B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tunglam0605?tab=repositories)
+[![Email](https://img.shields.io/badge/EMAIL-0E7490?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tunglam652004@gmail.com)
+[![GitHub](https://img.shields.io/badge/PROJECTS-0E7490?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tunglam0605?tab=repositories)
 
 [English](./README.md) &nbsp;·&nbsp; [Tiếng Việt](./README_VI.md)
 
+<sub>SYSTEM DESIGN / REALTIME CONTROL / ROBOT INTEGRATION</sub>
+
 </div>
 
-## Engineering real systems
+## 01 // ENGINEERING PROFILE
 
 I build robotic systems across firmware, motion control, perception and industrial communication — connecting microcontrollers, SBCs and higher-level robot software into a complete system.
 
@@ -28,58 +30,26 @@ I build robotic systems across firmware, motion control, perception and industri
 </tr>
 </table>
 
-## Selected work
+## 02 // PROJECT LAB
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/STM32-micro-ROS">Real-time MCU × ROS 2</a></h3>
-<p>STM32F407 research firmware with an independent 1 kHz task. Hardware qualification ongoing.</p>
-<sub><b>STM32 · FreeRTOS · ROS 2</b></sub><br />
-<a href="https://github.com/Tunglam0605/STM32-micro-ROS">Explore repository &rarr;</a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/TungLam-FuzzyPID">Reusable control algorithms</a></h3>
-<p>Hardware-independent PID and fuzzy gain scheduling, with filtering and anti-windup.</p>
-<sub><b>C/C++ · Control</b></sub><br />
-<a href="https://github.com/Tunglam0605/TungLam-FuzzyPID">Explore repository &rarr;</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD">Mobile robot foundations</a></h3>
-<p>Reusable mecanum / omni four-wheel control library for Arduino Mega.</p>
-<sub><b>Kinematics · Arduino</b></sub><br />
-<a href="https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD">Explore repository &rarr;</a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/Ros2---Robot">Robot software integration</a></h3>
-<p>ROS 2 navigation and integration of high-level robot control.</p>
-<sub><b>ROS 2 · Navigation</b></sub><br />
-<a href="https://github.com/Tunglam0605/Ros2---Robot">Explore repository &rarr;</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/remote-workstation-mcp">Remote Workstation MCP</a></h3>
-<p>Policy-controlled engineering workstations, diagnostics and structured workflows.</p>
-<sub><b>MCP · Engineering Tools</b></sub><br />
-<a href="https://github.com/Tunglam0605/remote-workstation-mcp">Explore repository &rarr;</a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/engineering-agent-stack">Engineering Agent Stack</a></h3>
-<p>AI engineering orchestration with bounded writes and independent verification.</p>
-<sub><b>AI Agents · Automation</b></sub><br />
-<a href="https://github.com/Tunglam0605/engineering-agent-stack">Explore repository &rarr;</a>
-</td>
-</tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/Tunglam0605/STM32-micro-ROS"><img src="./assets/project-01.svg" width="48%" alt="STM32F407 research firmware with independent 1 kHz task; hardware qualification ongoing" /></a>
+<a href="https://github.com/Tunglam0605/TungLam-FuzzyPID"><img src="./assets/project-02.svg" width="48%" alt="Hardware-independent PID and fuzzy gain scheduling" /></a>
+
+<a href="https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD"><img src="./assets/project-03.svg" width="48%" alt="Four-wheel mecanum and omni control library" /></a>
+<a href="https://github.com/Tunglam0605/Ros2---Robot"><img src="./assets/project-04.svg" width="48%" alt="ROS 2 navigation and integration" /></a>
+
+<a href="https://github.com/Tunglam0605/remote-workstation-mcp"><img src="./assets/project-05.svg" width="48%" alt="Policy-controlled remote engineering workflows" /></a>
+<a href="https://github.com/Tunglam0605/engineering-agent-stack"><img src="./assets/project-06.svg" width="48%" alt="AI engineering orchestration and independent verification" /></a>
+
+</div>
 
 [Explore all repositories →](https://github.com/Tunglam0605?tab=repositories)
 
-Industrial robot firmware, RTOS migration and private integrations are described only at a high level; internal implementations remain private.
+STM32-micro-ROS hardware qualification is ongoing. Industrial robot firmware, RTOS migration and private integrations are described only at a high level; internal implementations remain private.
 
-## How I engineer
+## 03 // SYSTEM ARCHITECTURE
 
 <img src="./assets/firmware-architecture.svg" width="100%" alt="Reference architecture: host, gateway, logic center, control, BSP; sensor feedback and independent safety paths." />
 
@@ -93,7 +63,7 @@ Industrial robot firmware, RTOS migration and private integrations are described
 
 The diagram is a reference pattern, not a universal architecture. Task rates and safety mechanisms depend on the application.
 
-## Technology stack
+## 04 // TECH STACK
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,docker,qt,opencv&perline=8" alt="C, C++, Python, Linux, Git, Docker, Qt and OpenCV" />
@@ -111,7 +81,7 @@ The diagram is a reference pattern, not a universal architecture. Task rates and
 
 <div align="center"><sub>Keil MDK · STM32CubeMX · ESP-IDF · CMake · West · GDB · OpenOCD · ST-Link</sub></div>
 
-## Journey & milestones
+## 05 // JOURNEY
 
 **2026 – present** · Postgraduate studies, Control & Automation Engineering — UNETI  
 **2022 – 2026** · Control & Automation Engineering degree — UNETI  
