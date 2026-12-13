@@ -4,14 +4,16 @@
 
 <br />
 
-[![Email](https://img.shields.io/badge/EMAIL-25364B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tunglam652004@gmail.com)
-[![GitHub](https://img.shields.io/badge/PROJECTS-25364B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tunglam0605?tab=repositories)
+[![Email](https://img.shields.io/badge/EMAIL-0E7490?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tunglam652004@gmail.com)
+[![GitHub](https://img.shields.io/badge/PROJECTS-0E7490?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tunglam0605?tab=repositories)
 
 [English](./README.md) &nbsp;·&nbsp; [Tiếng Việt](./README_VI.md)
 
+<sub>Thiết kế hệ thống · Điều khiển realtime · Tích hợp robot</sub>
+
 </div>
 
-## Xây dựng hệ thống thực tế
+## 01 // ENGINEERING PROFILE · Về tôi
 
 Tôi phát triển hệ thống robot từ firmware, điều khiển chuyển động, thị giác máy đến truyền thông công nghiệp — kết nối vi điều khiển, SBC và phần mềm robot cấp cao thành một hệ thống hoàn chỉnh.
 
@@ -28,58 +30,26 @@ Tôi phát triển hệ thống robot từ firmware, điều khiển chuyển đ
 </tr>
 </table>
 
-## Dự án tiêu biểu
+## 02 // PROJECT LAB · Dự án tiêu biểu
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/STM32-micro-ROS">Real-time MCU × ROS 2</a></h3>
-<p>Firmware nghiên cứu STM32F407 với task 1 kHz độc lập. Đang nghiệm thu phần cứng.</p>
-<sub><b>STM32 · FreeRTOS · ROS 2</b></sub><br />
-<a href="https://github.com/Tunglam0605/STM32-micro-ROS">Xem dự án &rarr;</a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/TungLam-FuzzyPID">Reusable control algorithms</a></h3>
-<p>PID và fuzzy gain scheduling độc lập phần cứng, có bộ lọc và anti-windup.</p>
-<sub><b>C/C++ · Control</b></sub><br />
-<a href="https://github.com/Tunglam0605/TungLam-FuzzyPID">Xem dự án &rarr;</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD">Mobile robot foundations</a></h3>
-<p>Thư viện điều khiển robot Mecanum / Omni bốn bánh trên Arduino Mega.</p>
-<sub><b>Kinematics · Arduino</b></sub><br />
-<a href="https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD">Xem dự án &rarr;</a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/Ros2---Robot">Robot software integration</a></h3>
-<p>Navigation và tích hợp điều khiển robot cấp cao với ROS 2.</p>
-<sub><b>ROS 2 · Navigation</b></sub><br />
-<a href="https://github.com/Tunglam0605/Ros2---Robot">Xem dự án &rarr;</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/remote-workstation-mcp">Remote Workstation MCP</a></h3>
-<p>Điều phối workstation có phân quyền, diagnostics và quy trình kỹ thuật.</p>
-<sub><b>MCP · Engineering Tools</b></sub><br />
-<a href="https://github.com/Tunglam0605/remote-workstation-mcp">Xem dự án &rarr;</a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tunglam0605/engineering-agent-stack">Engineering Agent Stack</a></h3>
-<p>Điều phối AI Engineering có giới hạn quyền ghi và kiểm chứng độc lập.</p>
-<sub><b>AI Agents · Automation</b></sub><br />
-<a href="https://github.com/Tunglam0605/engineering-agent-stack">Xem dự án &rarr;</a>
-</td>
-</tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/Tunglam0605/STM32-micro-ROS"><img src="./assets/project-01.svg" width="48%" alt="STM32F407 research firmware with independent 1 kHz task; hardware qualification ongoing" /></a>
+<a href="https://github.com/Tunglam0605/TungLam-FuzzyPID"><img src="./assets/project-02.svg" width="48%" alt="Hardware-independent PID and fuzzy gain scheduling" /></a>
+
+<a href="https://github.com/Tunglam0605/TungLam-OmniMecanum-4WD"><img src="./assets/project-03.svg" width="48%" alt="Four-wheel mecanum and omni control library" /></a>
+<a href="https://github.com/Tunglam0605/Ros2---Robot"><img src="./assets/project-04.svg" width="48%" alt="ROS 2 navigation and integration" /></a>
+
+<a href="https://github.com/Tunglam0605/remote-workstation-mcp"><img src="./assets/project-05.svg" width="48%" alt="Policy-controlled remote engineering workflows" /></a>
+<a href="https://github.com/Tunglam0605/engineering-agent-stack"><img src="./assets/project-06.svg" width="48%" alt="AI engineering orchestration and independent verification" /></a>
+
+</div>
 
 [Xem toàn bộ repository →](https://github.com/Tunglam0605?tab=repositories)
 
-Firmware robot công nghiệp, chuyển đổi RTOS và tích hợp private chỉ được mô tả ở mức lĩnh vực; chi tiết triển khai nội bộ không công khai.
+STM32-micro-ROS đang tiếp tục nghiệm thu phần cứng. Firmware robot công nghiệp, chuyển đổi RTOS và tích hợp private chỉ được mô tả ở mức lĩnh vực; chi tiết triển khai nội bộ không công khai.
 
-## Phong cách kỹ thuật
+## 03 // SYSTEM ARCHITECTURE · Phong cách kỹ thuật
 
 <img src="./assets/firmware-architecture.svg" width="100%" alt="Kiến trúc tham chiếu: host, gateway, logic center, control, BSP; phản hồi cảm biến và bảo vệ độc lập." />
 
@@ -93,7 +63,7 @@ Firmware robot công nghiệp, chuyển đổi RTOS và tích hợp private ch�
 
 Sơ đồ là kiến trúc tham chiếu, không áp dụng máy móc cho mọi dự án. Tần số task và cơ chế an toàn phụ thuộc ứng dụng.
 
-## Công nghệ & công cụ
+## 04 // TECH STACK · Công nghệ
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,docker,qt,opencv&perline=8" alt="C, C++, Python, Linux, Git, Docker, Qt and OpenCV" />
@@ -111,7 +81,7 @@ Sơ đồ là kiến trúc tham chiếu, không áp dụng máy móc cho mọi d
 
 <div align="center"><sub>Keil MDK · STM32CubeMX · ESP-IDF · CMake · West · GDB · OpenOCD · ST-Link</sub></div>
 
-## Hành trình & dấu mốc
+## 05 // JOURNEY · Hành trình
 
 **2026 – nay** · Cao học Điều khiển & Tự động hóa — UNETI  
 **2022 – 2026** · Tốt nghiệp đại học ngành Điều khiển & Tự động hóa — UNETI  
