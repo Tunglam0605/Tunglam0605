@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="192" viewBox="0 0 1000 192" role="img" aria-label="Firmware architecture from host to gateway, logic center, control and hardware, with feedback and safety">
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#9aafc3"/></marker></defs>
+<rect width="1000" height="192" rx="12" fill="#101c2b"/>
+<g font-family="Arial, sans-serif">
+<text x="24" y="27" font-size="11" font-weight="700" letter-spacing="2" fill="#ffad73">REFERENCE FIRMWARE ARCHITECTURE</text>
+<g fill="#1b2b3e" stroke="#50667e"><rect x="24" y="48" width="164" height="57" rx="7"/><rect x="218" y="48" width="164" height="57" rx="7"/><rect x="412" y="48" width="176" height="57" rx="7" stroke="#ff944d" stroke-width="1.5"/><rect x="618" y="48" width="164" height="57" rx="7"/><rect x="812" y="48" width="164" height="57" rx="7"/></g>
+<g font-size="15" font-weight="700" fill="#f4f7fb" text-anchor="middle"><text x="106" y="70">Host / SBC</text><text x="300" y="70">Gateway</text><text x="500" y="70" fill="#ffb17b">Logic Center</text><text x="700" y="70">Control</text><text x="894" y="70">BSP / Drivers</text></g>
+<g font-size="11" fill="#a8bbce" text-anchor="middle"><text x="106" y="90">ROS 2 · PC · HMI</text><text x="300" y="90">Validate &amp; route</text><text x="500" y="90">State · arbitration</text><text x="700" y="90">Realtime execution</text><text x="894" y="90">Hardware access</text></g>
+<g stroke="#9aafc3" stroke-width="1.4" fill="none" marker-end="url(#a)"><path d="M190 77H214" marker-start="url(#a)"/><path d="M384 77H408" marker-start="url(#a)"/><path d="M590 77H614"/><path d="M784 77H808"/><path d="M894 108V132H500V109"/><path d="M700 132V109"/></g>
+<text x="895" y="145" font-size="11" text-anchor="end" fill="#a8bbce">Sensor feedback / telemetry</text>
+<path d="M24 160H976" stroke="#34465b"/>
+<text x="500" y="180" font-size="12" text-anchor="middle" fill="#ffb17b">Independent safety paths · bounded timing · explicit ownership</text>
+</g></svg>
