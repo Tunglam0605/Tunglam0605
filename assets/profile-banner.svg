@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+<title id="title">Tùng Lâm Automation — Nguyễn Khắc Tùng Lâm</title>
+<desc id="desc">Robotics and Embedded Systems Engineer. Architecture before code.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#17283a"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#e97d32" stop-opacity=".23"/><stop offset="1" stop-color="#e97d32" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8ba1b8" stroke-opacity=".10"/></pattern>
+<clipPath id="clip"><rect width="1000" height="270" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="270" fill="url(#bg)"/>
+<rect x="600" width="400" height="270" fill="url(#grid)"/>
+<ellipse cx="825" cy="120" rx="230" ry="210" fill="url(#glow)"/>
+<path d="M0 0H1000" stroke="#ff944d" stroke-width="6"/>
+<path d="M0 269H1000" stroke="#36475b" stroke-width="2"/>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<rect x="44" y="35" width="8" height="8" rx="2" fill="#ff944d"/>
+<text x="65" y="44" fill="#ffb17b" font-size="13" font-weight="700" letter-spacing="3">TÙNG LÂM AUTOMATION</text>
+<text x="44" y="100" fill="#f6f8fc" font-size="40" font-weight="700">Nguyễn Khắc Tùng Lâm</text>
+<text x="45" y="136" fill="#d0dce8" font-size="21">Robotics &amp; Embedded Systems Engineer</text>
+<path d="M45 156H550" stroke="#55677c" stroke-opacity=".65"/>
+<text x="45" y="181" fill="#aebfd0" font-size="15">REAL-TIME FIRMWARE  /  ROS 2  /  MACHINE VISION</text>
+<text x="45" y="223" fill="#ffb17b" font-size="17" font-weight="700">Architecture before code.</text>
+<text x="45" y="246" fill="#8fa3b8" font-size="13">Build real systems. Verify every layer.</text>
+</g>
+<g transform="translate(800 125)" stroke-linecap="round" stroke-linejoin="round">
+<circle r="102" fill="none" stroke="#6f8297" stroke-dasharray="3 8" opacity=".6"/>
+<circle r="82" fill="none" stroke="#53697f" stroke-width="1"/>
+<path d="M-120 0H-95M95 0H120M0 -120V-96M0 96V120" stroke="#73869a" stroke-width="1.5"/>
+<g transform="rotate(-30)">
+<rect x="-46" y="-56" width="92" height="112" rx="12" fill="#192b3d" stroke="#ff9b56" stroke-width="2"/>
+<g fill="#0b1220" stroke="#a0b2c4" stroke-width="1.5">
+<rect x="-61" y="-51" width="20" height="38" rx="5"/><rect x="41" y="-51" width="20" height="38" rx="5"/><rect x="-61" y="13" width="20" height="38" rx="5"/><rect x="41" y="13" width="20" height="38" rx="5"/>
+</g>
+<g stroke="#61798e" stroke-width="1.3"><path d="M-58 -44l14 12m-14 0 14 12m88-24 14 12m-14 0 14 12M-58 20l14 12m-14 0 14 12m88-24 14 12m-14 0 14 12"/></g>
+<rect x="-23" y="-23" width="46" height="46" rx="5" fill="#101c29" stroke="#a5b8cc"/>
+<rect x="-12" y="-12" width="24" height="24" rx="2" fill="#e78b4c" fill-opacity=".23" stroke="#ffae72"/>
+<g stroke="#a5b8cc" stroke-width="1.4"><path d="M-16 -29v6m8-6v6m8-6v6m8-6v6m8-6v6M-16 23v6m8-6v6m8-6v6m8-6v6m8-6v6M-29 -16h6m-6 8h6m-6 8h6m-6 8h6m-6 8h6M23 -16h6m-6 8h6m-6 8h6m-6 8h6m-6 8h6"/></g>
+<path d="M0 -35v-12m-5 5 5-5 5 5" stroke="#ff9b56" stroke-width="2" fill="none"/>
+</g>
+<path d="M0 0H118M0 0V-110" stroke="#ff9b56" stroke-opacity=".5" stroke-dasharray="4 5" fill="none"/>
+<circle r="3" fill="#ffb17b"/>
+</g>
+<g font-family="monospace" font-size="11" fill="#a7bbce"><text x="932" y="120">X</text><text x="806" y="19">Y</text><text x="700" y="250">MCU  /  CONTROL  /  ROBOT</text></g>
+</g></svg>
